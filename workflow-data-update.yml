@@ -1,0 +1,33 @@
+name: GlobalVista data update (report-only)
+
+# Auto-Update Engine scheduling. SAFE BY DEFAULT: checks official sources,
+# writes data-health.json + review-queue.json, and commits ONLY those report
+# files. It never edits or publishes opportunity facts — a human reviews the
+# queue and approves changes (accuracy > speed).
+# To switch on: push this repo to GitHub. Nothing else is required.
+
+on:
+  schedule:
+    - cron: "15 3 * * *" # daily 03:15 UTC (08:15 PKT)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  check-sources:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check official sources
+        run: node --experimental-strip-types scripts/check-sources.ts
+      - name: Commit health report (report files only)
+        run: |
+          git config user.name "globalvista-data-bot"
+          git config user.email "data-bot@globalvista.local"
+          git add data-health.json review-queue.json
+          git diff --cached --quiet || git commit -m "data: daily source health report"
+          git push

@@ -1,0 +1,118 @@
+{
+  "summary": {
+    "checkedAt": "2026-12-25T21:19:48.820Z",
+    "total": 8,
+    "ok": 2,
+    "changed": 0,
+    "broken": 1,
+    "moved": 5,
+    "blockedByRobots": 0,
+    "reviewQueueItems": 6
+  },
+  "results": [
+    {
+      "id": "em-catalogue",
+      "name": "Erasmus Mundus Catalogue (EACEA)",
+      "kind": "scholarship",
+      "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+      "checkedAt": "2026-12-25T21:18:59.957Z",
+      "status": 200,
+      "finalUrl": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+      "title": "Erasmus Mundus Catalogue - European Education and Culture Executive Agency",
+      "contentHash": "bc29d299940d0b06",
+      "outcome": "ok",
+      "detail": "Reachable, unchanged since last snapshot."
+    },
+    {
+      "id": "csc-uk",
+      "name": "Commonwealth Scholarship Commission",
+      "kind": "scholarship",
+      "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+      "checkedAt": "2026-12-25T21:19:02.837Z",
+      "status": 200,
+      "finalUrl": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/",
+      "title": "Commonwealth Shared Scholarships - Commonwealth Scholarship Commission in the UK",
+      "contentHash": "08680471d02eb2eb",
+      "outcome": "moved",
+      "detail": "Redirects to https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/ — update registry after review."
+    },
+    {
+      "id": "stipendium",
+      "name": "Stipendium Hungaricum / Tempus",
+      "kind": "scholarship",
+      "url": "https://stipendiumhungaricum.hu",
+      "checkedAt": "2026-12-25T21:19:07.674Z",
+      "status": 200,
+      "finalUrl": "https://stipendiumhungaricum.hu/",
+      "title": "Redirecting...",
+      "contentHash": "6a8af51819b8f36f",
+      "outcome": "moved",
+      "detail": "Redirects to https://stipendiumhungaricum.hu/ — update registry after review."
+    },
+    {
+      "id": "turkiye-burslari",
+      "name": "Türkiye Burslari / YTB",
+      "kind": "scholarship",
+      "url": "https://www.turkiyeburslari.gov.tr",
+      "checkedAt": "2026-12-25T21:19:11.497Z",
+      "status": 200,
+      "finalUrl": "https://www.turkiyeburslari.gov.tr/",
+      "title": "T&#xFC;rkiye Scholarships",
+      "contentHash": "daf05aa3de6b14cf",
+      "outcome": "moved",
+      "detail": "Redirects to https://www.turkiyeburslari.gov.tr/ — update registry after review."
+    },
+    {
+      "id": "fulbright-usefp",
+      "name": "Fulbright Pakistan / USEFP",
+      "kind": "scholarship",
+      "url": "https://usefp.org/scholarships/fulbright-scholar.cfm",
+      "checkedAt": "2026-12-25T21:19:15.770Z",
+      "status": 200,
+      "finalUrl": "https://usefp.org/scholarships/fulbright-scholar.cfm",
+      "title": "USEFP - Fulbright Scholar",
+      "contentHash": "4c08bb6c36833398",
+      "outcome": "ok",
+      "detail": "Reachable, unchanged since last snapshot."
+    },
+    {
+      "id": "daad",
+      "name": "DAAD scholarship database",
+      "kind": "scholarship",
+      "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+      "checkedAt": "2026-12-25T21:19:20.082Z",
+      "status": null,
+      "finalUrl": null,
+      "title": null,
+      "contentHash": null,
+      "outcome": "broken",
+      "detail": "fetch failed"
+    },
+    {
+      "id": "ucas",
+      "name": "UCAS (UK admissions)",
+      "kind": "admissions",
+      "url": "https://www.ucas.com",
+      "checkedAt": "2026-12-25T21:19:42.371Z",
+      "status": 200,
+      "finalUrl": "https://www.ucas.com/",
+      "title": "Choose your future | UCAS",
+      "contentHash": "eeb7be03a9e4af0f",
+      "outcome": "moved",
+      "detail": "Redirects to https://www.ucas.com/ — update registry after review."
+    },
+    {
+      "id": "universitaly",
+      "name": "Universitaly (Italy admissions)",
+      "kind": "admissions",
+      "url": "https://www.universitaly.it",
+      "checkedAt": "2026-12-25T21:19:45.148Z",
+      "status": 200,
+      "finalUrl": "https://www.universitaly.it/it",
+      "title": "Homepage - Universitaly",
+      "contentHash": "c166d45209f03596",
+      "outcome": "moved",
+      "detail": "Redirects to https://www.universitaly.it/it — update registry after review."
+    }
+  ]
+}

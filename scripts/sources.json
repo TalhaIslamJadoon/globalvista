@@ -1,0 +1,13 @@
+{
+  "comment": "Auto-Update Engine source registry. Types: webpage | rss | api. Only official sources; respect robots/terms; detected changes go to review queue, never auto-publish.",
+  "sources": [
+    { "id": "em-catalogue", "name": "Erasmus Mundus Catalogue (EACEA)", "kind": "scholarship", "sourceType": "webpage", "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en", "cadenceDays": 7 },
+    { "id": "csc-uk", "name": "Commonwealth Scholarship Commission", "kind": "scholarship", "sourceType": "webpage", "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/", "cadenceDays": 7 },
+    { "id": "stipendium", "name": "Stipendium Hungaricum / Tempus", "kind": "scholarship", "sourceType": "webpage", "url": "https://stipendiumhungaricum.hu", "cadenceDays": 7 },
+    { "id": "turkiye-burslari", "name": "Türkiye Burslari / YTB", "kind": "scholarship", "sourceType": "webpage", "url": "https://www.turkiyeburslari.gov.tr", "cadenceDays": 7 },
+    { "id": "fulbright-usefp", "name": "Fulbright Pakistan / USEFP", "kind": "scholarship", "sourceType": "webpage", "url": "https://usefp.org/scholarships/fulbright-scholar.cfm", "cadenceDays": 7 },
+    { "id": "daad", "name": "DAAD scholarship database", "kind": "scholarship", "sourceType": "webpage", "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/", "cadenceDays": 14 },
+    { "id": "ucas", "name": "UCAS (UK admissions)", "kind": "admissions", "sourceType": "webpage", "url": "https://www.ucas.com", "cadenceDays": 14 },
+    { "id": "universitaly", "name": "Universitaly (Italy admissions)", "kind": "admissions", "sourceType": "webpage", "url": "https://www.universitaly.it", "cadenceDays": 14 }
+  ]
+}

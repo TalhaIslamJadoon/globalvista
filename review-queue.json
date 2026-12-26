@@ -1,0 +1,62 @@
+[
+  {
+    "type": "source-change",
+    "sourceId": "csc-uk",
+    "kind": "scholarship",
+    "outcome": "moved",
+    "detail": "Redirects to https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/ — update registry after review.",
+    "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+    "status": "Awaiting review",
+    "detectedAt": "2026-12-25T21:19:02.837Z"
+  },
+  {
+    "type": "source-change",
+    "sourceId": "stipendium",
+    "kind": "scholarship",
+    "outcome": "moved",
+    "detail": "Redirects to https://stipendiumhungaricum.hu/ — update registry after review.",
+    "url": "https://stipendiumhungaricum.hu",
+    "status": "Awaiting review",
+    "detectedAt": "2026-12-25T21:19:07.674Z"
+  },
+  {
+    "type": "source-change",
+    "sourceId": "turkiye-burslari",
+    "kind": "scholarship",
+    "outcome": "moved",
+    "detail": "Redirects to https://www.turkiyeburslari.gov.tr/ — update registry after review.",
+    "url": "https://www.turkiyeburslari.gov.tr",
+    "status": "Awaiting review",
+    "detectedAt": "2026-12-25T21:19:11.497Z"
+  },
+  {
+    "type": "source-change",
+    "sourceId": "daad",
+    "kind": "scholarship",
+    "outcome": "broken",
+    "detail": "fetch failed",
+    "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+    "status": "Awaiting review",
+    "detectedAt": "2026-12-25T21:19:20.082Z"
+  },
+  {
+    "type": "source-change",
+    "sourceId": "ucas",
+    "kind": "admissions",
+    "outcome": "moved",
+    "detail": "Redirects to https://www.ucas.com/ — update registry after review.",
+    "url": "https://www.ucas.com",
+    "status": "Awaiting review",
+    "detectedAt": "2026-12-25T21:19:42.371Z"
+  },
+  {
+    "type": "source-change",
+    "sourceId": "universitaly",
+    "kind": "admissions",
+    "outcome": "moved",
+    "detail": "Redirects to https://www.universitaly.it/it — update registry after review.",
+    "url": "https://www.universitaly.it",
+    "status": "Awaiting review",
+    "detectedAt": "2026-12-25T21:19:45.148Z"
+  }
+]
