@@ -10,6 +10,7 @@ jobs:
       - name: Extract source
         run: |
           unzip -o globalvista-app.zip
+          for f in .github/workflows/*.yml .github/workflows/*.yaml; do [ -e "$f" ] || continue; [ "$f" = ".github/workflows/unzip-source.yml" ] || mv "$f" "workflow-$(basename "$f")"; done
           rm globalvista-app.zip .github/workflows/unzip-source.yml
           git config user.name "Talha Islam"
           git config user.email "talhaislam153@gmail.com"
