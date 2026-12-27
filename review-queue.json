@@ -1,13 +1,23 @@
 [
   {
     "type": "source-change",
+    "sourceId": "em-catalogue",
+    "kind": "scholarship",
+    "outcome": "changed",
+    "detail": "Content changed since last snapshot — possible new cycle/intake. Human review required before publishing anything.",
+    "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+    "status": "Awaiting review",
+    "detectedAt": "2026-12-27T10:22:57.981Z"
+  },
+  {
+    "type": "source-change",
     "sourceId": "csc-uk",
     "kind": "scholarship",
     "outcome": "moved",
     "detail": "Redirects to https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/ — update registry after review.",
     "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
     "status": "Awaiting review",
-    "detectedAt": "2026-12-25T21:19:02.837Z"
+    "detectedAt": "2026-12-27T10:23:00.028Z"
   },
   {
     "type": "source-change",
@@ -17,7 +27,7 @@
     "detail": "Redirects to https://stipendiumhungaricum.hu/ — update registry after review.",
     "url": "https://stipendiumhungaricum.hu",
     "status": "Awaiting review",
-    "detectedAt": "2026-12-25T21:19:07.674Z"
+    "detectedAt": "2026-12-27T10:23:03.000Z"
   },
   {
     "type": "source-change",
@@ -27,17 +37,17 @@
     "detail": "Redirects to https://www.turkiyeburslari.gov.tr/ — update registry after review.",
     "url": "https://www.turkiyeburslari.gov.tr",
     "status": "Awaiting review",
-    "detectedAt": "2026-12-25T21:19:11.497Z"
+    "detectedAt": "2026-12-27T10:23:05.513Z"
   },
   {
     "type": "source-change",
     "sourceId": "daad",
     "kind": "scholarship",
     "outcome": "broken",
-    "detail": "fetch failed",
+    "detail": "HTTP 403",
     "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
     "status": "Awaiting review",
-    "detectedAt": "2026-12-25T21:19:20.082Z"
+    "detectedAt": "2026-12-27T10:23:09.465Z"
   },
   {
     "type": "source-change",
@@ -47,7 +57,7 @@
     "detail": "Redirects to https://www.ucas.com/ — update registry after review.",
     "url": "https://www.ucas.com",
     "status": "Awaiting review",
-    "detectedAt": "2026-12-25T21:19:42.371Z"
+    "detectedAt": "2026-12-27T10:23:11.758Z"
   },
   {
     "type": "source-change",
@@ -57,6 +67,6 @@
     "detail": "Redirects to https://www.universitaly.it/it — update registry after review.",
     "url": "https://www.universitaly.it",
     "status": "Awaiting review",
-    "detectedAt": "2026-12-25T21:19:45.148Z"
+    "detectedAt": "2026-12-27T10:23:13.387Z"
   }
 ]
