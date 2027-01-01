@@ -7,7 +7,7 @@
     "detail": "Content changed since last snapshot — possible new cycle/intake. Human review required before publishing anything.",
     "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
     "status": "Awaiting review",
-    "detectedAt": "2026-12-31T11:03:10.076Z"
+    "detectedAt": "2027-01-01T11:11:37.638Z"
   },
   {
     "type": "source-change",
@@ -17,17 +17,17 @@
     "detail": "Redirects to https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/ — update registry after review.",
     "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
     "status": "Awaiting review",
-    "detectedAt": "2026-12-31T11:03:13.011Z"
+    "detectedAt": "2027-01-01T11:11:39.543Z"
   },
   {
     "type": "source-change",
     "sourceId": "stipendium",
     "kind": "scholarship",
-    "outcome": "moved",
-    "detail": "Redirects to https://stipendiumhungaricum.hu/ — update registry after review.",
+    "outcome": "broken",
+    "detail": "fetch failed",
     "url": "https://stipendiumhungaricum.hu",
     "status": "Awaiting review",
-    "detectedAt": "2026-12-31T11:03:16.598Z"
+    "detectedAt": "2027-01-01T11:11:42.202Z"
   },
   {
     "type": "source-change",
@@ -37,17 +37,27 @@
     "detail": "Redirects to https://www.turkiyeburslari.gov.tr/ — update registry after review.",
     "url": "https://www.turkiyeburslari.gov.tr",
     "status": "Awaiting review",
-    "detectedAt": "2026-12-31T11:03:19.521Z"
+    "detectedAt": "2027-01-01T11:12:04.691Z"
+  },
+  {
+    "type": "source-change",
+    "sourceId": "fulbright-usefp",
+    "kind": "scholarship",
+    "outcome": "changed",
+    "detail": "Content changed since last snapshot — possible new cycle/intake. Human review required before publishing anything.",
+    "url": "https://usefp.org/scholarships/fulbright-scholar.cfm",
+    "status": "Awaiting review",
+    "detectedAt": "2027-01-01T11:12:07.216Z"
   },
   {
     "type": "source-change",
     "sourceId": "daad",
     "kind": "scholarship",
-    "outcome": "broken",
-    "detail": "HTTP 403",
+    "outcome": "moved",
+    "detail": "Redirects to https://www.daad-interim.de/de/ — update registry after review.",
     "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
     "status": "Awaiting review",
-    "detectedAt": "2026-12-31T11:03:23.998Z"
+    "detectedAt": "2027-01-01T11:12:09.144Z"
   },
   {
     "type": "source-change",
@@ -57,7 +67,7 @@
     "detail": "Redirects to https://www.ucas.com/ — update registry after review.",
     "url": "https://www.ucas.com",
     "status": "Awaiting review",
-    "detectedAt": "2026-12-31T11:03:26.683Z"
+    "detectedAt": "2027-01-01T11:12:12.961Z"
   },
   {
     "type": "source-change",
@@ -67,6 +77,6 @@
     "detail": "Redirects to https://www.universitaly.it/it — update registry after review.",
     "url": "https://www.universitaly.it",
     "status": "Awaiting review",
-    "detectedAt": "2026-12-31T11:03:28.551Z"
+    "detectedAt": "2027-01-01T11:12:14.767Z"
   }
 ]
